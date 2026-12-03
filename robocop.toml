@@ -1,0 +1,8 @@
+[tool.robocop.lint]
+configure = [
+    "line-too-long.line_length=120",
+    "too-long-test-case.severity=E",
+    # convenção da formação: keyword em português, como frase ("Abrir a tela de login")
+    "wrong-case-in-keyword-name.convention=first_word_capitalized",
+    "wrong-case-in-keyword-call.convention=first_word_capitalized",
+]
