@@ -1,0 +1,6 @@
+# Execução na impressora conectada a esta máquina.
+# A porta é descoberta sozinha; para fixar, acrescente: -v PORTA:COM5
+--variable CONEXAO:serial
+--exclude simulado
+--outputdir results/equipamento
+--xunit xunit.xml

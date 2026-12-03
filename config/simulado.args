@@ -1,0 +1,5 @@
+# Execução sem impressora: roda em qualquer máquina e no pipeline.
+--variable CONEXAO:simulado
+--exclude equipamento
+--outputdir results/simulado
+--xunit xunit.xml
