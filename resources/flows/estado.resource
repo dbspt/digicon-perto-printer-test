@@ -12,8 +12,8 @@ A impressora deve estar com papel
 
 A impressora deve indicar falta de papel
     [Documentation]    Bits 5 e 6 do estado do papel ligados.
-    ${papel}=    Ler estado    papel
-    Should Be True    ${papel}[sem_papel]    msg=A impressora não indicou a falta de papel.
+    ${papel}=          Ler estado    papel
+    Should Be True     ${papel}[sem_papel]    msg=A impressora não indicou a falta de papel.
 
 A impressora deve indicar pouco papel
     [Documentation]    Bits 2 e 3 do estado do papel ligados.
